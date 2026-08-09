@@ -20,7 +20,7 @@ if(room = room_andar1)
 if(room = room_andar2)
 {
     var _essencia = instance_number(obj_espirit)
-    if (_essencia<=90) 
+    if (_essencia<=80) 
     {
         pergunta = true	
     }

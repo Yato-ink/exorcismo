@@ -28,6 +28,7 @@
   },
   "name":"exorcismo",
   "resources":[
+    {"id":{"name":"font_contador","path":"fonts/font_contador/font_contador.yy",},},
     {"id":{"name":"Note1","path":"notes/Note1/Note1.yy",},},
     {"id":{"name":"obj_camera","path":"objects/obj_camera/obj_camera.yy",},},
     {"id":{"name":"obj_chao","path":"objects/obj_chao/obj_chao.yy",},},
