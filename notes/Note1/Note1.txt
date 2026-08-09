@@ -22,9 +22,3 @@ sem utilidade no chao
 
 forno/eletrodomesticos: ele ira ter uma explosao 
 maior que pode acionar outros objetos 
-
-cacos de vidro:eles serao criados de copos,taças
-,etc "vidro em geral"
-
-armario: aonde tera objetos aleatorios como copos
-que podem ser acionados com a explosao de objetos

@@ -1,5 +1,6 @@
 if(place_meeting(x,y+vspeed,obj_chao))
 {
+    audio_play_sound(son_quicada,2,0)
     quicada --
     if (quicada>=0) 
     {
@@ -13,6 +14,7 @@ if(place_meeting(x,y+vspeed,obj_chao))
 }
 if(place_meeting(x+hspeed,y,obj_chao))
 {
+    audio_play_sound(son_quicada,2,0)
     quicada --
     if (quicada>=0) 
     {

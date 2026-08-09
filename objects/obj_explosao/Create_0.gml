@@ -1,0 +1,1 @@
+audio_play_sound(son_explosao,2,0)

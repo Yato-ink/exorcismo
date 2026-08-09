@@ -7,6 +7,7 @@ if(instance_exists(obj_controle))
         {
             if (mouse_check_button(mb_left)) 
             {
+                audio_play_sound(son_quicada,2,0)
             	var _talisma = instance_create_layer(x,y,"talisma",obj_talisma)
                 _talisma.image_angle = point_direction(x,y,mouse_x,mouse_y)
                 _talisma.direction = point_direction(x,y,mouse_x,mouse_y)
