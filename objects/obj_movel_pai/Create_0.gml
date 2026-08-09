@@ -1,0 +1,9 @@
+estados = "parado"
+movel = "lampada"
+pisca = false
+tempo_max = 0
+tempo = tempo_max
+animasao = 0
+sprite_atual = noone
+foi_asao = false
+pode_asao = false

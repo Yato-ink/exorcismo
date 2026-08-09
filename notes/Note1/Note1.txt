@@ -1,0 +1,30 @@
+objeto movel_pai tera as informasoes basicas
+dos objetos/movels que teram interasao com
+talisma e a explosao dele
+criando uma açao
+objeto movel_pai tera um timer quando ele for
+acionado por outros objetos sem ser o talisma
+
+objeto movel_pai tera uma maquina de estados
+
+estado:1 "parado" sera quando ele podera ser 
+acionado com talisma
+
+estado:2 "acionado" sera quando ele n tera uma
+açao com talisma e ta esperando o global.acionar
+para poder ir para o estado:3
+
+estado:3 "açao" sera quando ele acomtecera a açao
+as açoes serao as seguintes:
+
+lampada: ela irao cair do teto e serao objetos
+sem utilidade no chao
+
+forno/eletrodomesticos: ele ira ter uma explosao 
+maior que pode acionar outros objetos 
+
+cacos de vidro:eles serao criados de copos,taças
+,etc "vidro em geral"
+
+armario: aonde tera objetos aleatorios como copos
+que podem ser acionados com a explosao de objetos
